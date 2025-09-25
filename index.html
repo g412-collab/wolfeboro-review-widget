@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Leave us a Google Review</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      background: #f9fafb; 
+      margin:0;
+      height:100vh; /* full viewport height */
+      display:flex;
+      align-items:center;   /* vertical center */
+      justify-content:center; /* horizontal center */
+    }
+    .card {
+      border:1px solid #e5e7eb;
+      border-radius:16px;
+      padding:24px;
+      box-shadow:0 6px 18px rgba(0,0,0,.06);
+      background:#fff;
+      text-align: center;
+      max-width: 640px;
+      width: 90%; /* keeps it responsive on small screens */
+    }
+    .row { 
+      display:flex; 
+      gap:16px; 
+      align-items:center; 
+      justify-content:center; 
+      flex-wrap:wrap; 
+      margin-bottom: 16px; 
+    }
+    .logo img { width:48px; height:48px; border-radius:12px; }
+    h1 { font-size:1.25rem; margin:0; }
+    p { margin:.25rem 0 0; color:#6b7280; }
+    .stars { letter-spacing:2px; font-size:20px; margin:8px 0; color:#f59e0b; }
+    .cta {
+      display:inline-block;
+      margin-top:14px;
+      padding:14px 18px;
+      font-weight:600;
+      background:#1a73e8;
+      color:#fff;
+      text-decoration:none;
+      border-radius:12px;
+    }
+    .cta:hover { filter:brightness(0.95); }
+    .foot { margin-top:10px; color:#6b7280; font-size:.9rem }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="row">
+      <div class="logo">
+        <!-- Make sure Blue_Heart_2.png is in the same folder as this file -->
+        <img src="Blue_Heart_2.png" alt="Whole Hearted Logo">
+      </div>
+      <div>
+        <h1>Love your experience?</h1>
+        <p>Please take 30 seconds to leave us a Google review.</p>
+      </div>
+    </div>
+
+    <div class="stars" aria-label="5 stars">★★★★★</div>
+
+    <!-- Replace YOUR_PLACE_ID with your real Google Place ID or short review link -->
+    <a class="cta" target="_blank" rel="noopener"
+       href="https://search.google.com/local/writereview?placeid=ChIJhxHeI9Yls0wR7tnIjrguKD0">
+      Write a Google Review
+    </a>
+
+    <div class="foot">Your feedback helps other families find us. Thank you!</div>
+  </div>
+</body>
+</html>
